@@ -1,0 +1,19 @@
+# Exclude LaTeX manuscript sources, build artifacts, and local previews
+/manuscript.*
+/conference_101719.*
+/references.bib
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+pdf_preview/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

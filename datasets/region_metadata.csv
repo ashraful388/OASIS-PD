@@ -1,0 +1,5 @@
+region_idx,code,name,jurisdiction,water_stress_omega,prefill_nodes_4xH100,decode_nodes_4xH100,elec_price_usd_kwh,cooling_type,tz_offset_h,twb_min_c,twb_max_c,ci_night_g_kwh,ci_solar_dip_g_kwh,ewif_base_l_kwh,ewif_solar_dip_l_kwh,user_ingress_rtt_ms
+0,R1-JED,Jeddah Coastal (KSA),DOM,4.2,8,14,0.055,hybrid_coastal,0.0,23.5,30.5,505.0,245.0,1.15,0.5,8.0
+1,R2-RUH,Riyadh Inland (KSA),DOM,5.0,12,10,0.048,evap_arid,-0.3,18.5,29.0,530.0,365.0,1.45,0.85,12.0
+2,R3-FRA,Frankfurt Corridor (EU),CORR,1.6,10,8,0.145,economizer,-2.0,10.5,18.0,325.0,175.0,1.35,0.55,68.0
+3,R4-STO,Nordic Hub (SE),GLOB,0.5,6,6,0.072,free_air,-2.0,4.0,10.5,46.0,16.0,0.45,0.1,96.0
